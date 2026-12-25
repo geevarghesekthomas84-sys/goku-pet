@@ -1,0 +1,4 @@
+__pycache__/
+.venv/
+rebuilt.png
+.DS_Store
